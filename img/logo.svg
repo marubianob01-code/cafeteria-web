@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logotipo">
+  <circle cx="32" cy="32" r="30" fill="#f7efe5" stroke="#c8793a" stroke-width="3"/>
+  <path d="M18 26h26v10a13 13 0 0 1-13 13h0a13 13 0 0 1-13-13z" fill="#6b4226"/>
+  <path d="M44 29h4a5 5 0 0 1 0 10h-4" fill="none" stroke="#6b4226" stroke-width="3"/>
+  <path d="M25 21c0-3 3-3 3-6M32 21c0-3 3-3 3-6M39 21c0-3 3-3 3-6" fill="none" stroke="#c8793a" stroke-width="2" stroke-linecap="round"/>
+</svg>

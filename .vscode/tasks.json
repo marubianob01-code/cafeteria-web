@@ -1,0 +1,36 @@
+{
+  // See https://go.microsoft.com/fwlink/?LinkId=733558
+  // for the documentation about the tasks.json format
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Listar HTML",
+      "type": "shell",
+      "command": "Get-ChildItem *.html",
+      "problemMatcher": []
+    },
+    {
+      "label": "Comprimir proyecto",
+      "type": "shell",
+      "command": "tar -czf ../cafeteria-web.tar.gz .",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Preparar entrega",
+      "dependsOn": ["Listar HTML", "Comprimir proyecto"],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    },
+    {
+      "label": "Aviso de proyecto 2",
+      "type": "shell",
+      "command": "echo Proyecto cafeteria-web listo",
+      "runOptions": { "runOn": "folderOpen" },
+      "problemMatcher": []
+    }
+  ]
+}

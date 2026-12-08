@@ -1,0 +1,18 @@
+BODY{margin:0;FONT-FAMILY:Arial,Helvetica,sans-serif;color:#2B2118;background:#F7EFE5}
+.Cabecera {   background:#6B4226;
+color:#FFF;
+       padding:16px 32px;display:flex;align-items:center;gap:16px }
+.cabecera H1{margin:0;
+   font-size:28px}
+.MENU{background:#C8793A;padding:8px 32px}
+.MENU A{color:#FFFFFF;font-weight:BOLD;margin-right:24px;text-decoration:none}
+.contenido   {max-width:900px;
+   margin:32px auto;padding:0 16px}
+H2{color:#6B4226;
+border-bottom:2px solid #C8793A}
+  .TARJETA{background:#FFF;border:1px solid #E3D5C3;border-radius:8px;
+padding:16px;margin-bottom:16px}
+TABLE{width:100%;border-collapse:collapse;background:#fff}
+TH,TD{padding:9px 13px;border-bottom:1px solid #E3D5C3;text-align:left}
+TH{background:#6B4226;color:#FFF}
+.pie{text-align:center;padding:24px;color:#fff;background:#6B4226}

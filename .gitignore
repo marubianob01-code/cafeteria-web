@@ -1,0 +1,13 @@
+# Archivos que crea el sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Copias y registros
+*.log
+*.bak
+*.tmp
+
+# Por si el proyecto crece: dependencias y secretos
+node_modules/
+.env

@@ -1,0 +1,67 @@
+{
+  "Plantilla de página de la cafetería": {
+    "scope": "html",
+    "prefix": "cafe-pagina",
+    "description": "Página completa con cabecera, menú y pie",
+    "body": [
+      "<!doctype html>",
+      "<html lang=\"es\">",
+      "\t<head>",
+      "\t\t<meta charset=\"UTF-8\" />",
+      "\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+      "\t\t<title>${1:Título de la página} - Cafetería El Rincón</title>",
+      "\t\t<link rel=\"stylesheet\" href=\"css/estilos.css\" />",
+      "\t</head>",
+      "\t<body>",
+      "\t\t<header>",
+      "\t\t\t<img src=\"img/logo.svg\" alt=\"Logotipo de la cafetería El Rincón\" />",
+      "\t\t\t<h1>Cafetería El Rincón</h1>",
+      "\t\t</header>",
+      "",
+      "\t\t<nav>",
+      "\t\t\t<a href=\"index.html\">Inicio</a>",
+      "\t\t\t<a href=\"carta.html\">Carta</a>",
+      "\t\t</nav>",
+      "",
+      "\t\t<main>",
+      "\t\t\t<h2>${1:Título de la página}</h2>",
+      "\t\t\t$0",
+      "\t\t</main>",
+      "",
+      "\t\t<footer>",
+      "\t\t\t<p>",
+      "\t\t\t\t&copy; $CURRENT_YEAR Cafetería El Rincón · Proyecto de prácticas de Entornos de",
+      "\t\t\t\tDesarrollo",
+      "\t\t\t</p>",
+      "\t\t</footer>",
+      "\t</body>",
+      "</html>"
+    ]
+  },
+  "Tarjeta de producto": {
+    "scope": "html",
+    "prefix": "cafe-tarjeta",
+    "description": "Tarjeta con nombre, descripción y precio de un producto",
+    "body": [
+      "<div class=\"tarjeta\">",
+      "\t<h3>${1:Nombre del producto}</h3>",
+      "\t<p>${2:Descripción del producto}</p>",
+      "\t<p class=\"precio\">${3:0,00} €</p>",
+      "</div>",
+      "$0"
+    ]
+  },
+  "Cabecera de comentario": {
+    "scope": "html,css,javascript",
+    "prefix": "cafe-cabecera",
+    "description": "Comentario con autor y fecha",
+    "body": [
+      "$BLOCK_COMMENT_START",
+      "  Autor: ${1:Nombre del autor}",
+      "  Fecha: $CURRENT_DATE/$CURRENT_MONTH/$CURRENT_YEAR",
+      "  Descripción: ${2:Descripción del archivo}",
+      "$BLOCK_COMMENT_END",
+      "$0"
+    ]
+  }
+}
